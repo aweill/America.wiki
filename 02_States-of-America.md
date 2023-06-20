@@ -1,3 +1,22 @@
+As of June 20, 2023, there are approximately 2.4 million Chinese immigrants who have obtained green cards in the United States. This number has been steadily increasing over the past few decades, and is expected to continue to grow in the years to come.
+
+In fiscal year 2021, China was the third largest country of origin for new lawful permanent residents (LPRs), after Mexico and India. Approximately 51,000 (7 percent) of the nearly 740,000 new LPRs were from mainland China, Hong Kong, or Macau.
+
+There are a number of reasons why so many Chinese immigrants have chosen to come to the United States. Some are seeking better economic opportunities, while others are looking for a better education for their children. Still others are simply seeking a more free and open society.
+
+Whatever their reasons, Chinese immigrants have made a significant contribution to the United States. They are a diverse group of people, with a wide range of skills and talents. They have helped to make the United States a more vibrant and dynamic place.
+
+Here are some additional statistics about Chinese immigrants in the United States:
+
+The top five states with the largest Chinese immigrant populations are California, New York, New Jersey, Texas, and Florida.
+The most common occupations for Chinese immigrants are computer and mathematical occupations, management occupations, and sales and office occupations.
+The median household income for Chinese immigrants is $85,000.
+The educational attainment of Chinese immigrants is very high. Nearly half of Chinese immigrants have a bachelor's degree or higher.
+Chinese immigrants are an important part of the fabric of the United States. They have enriched our culture and made our country a better place.
+
+
+***
+
 
 There are 50 states in the United States. Here is a list of all 50 states along with their respective capitals:
 

@@ -24,6 +24,7 @@
 - Studio classroom: https://www.youtube.com/@SCStudioclassroomCom
 - TED talk: https://www.youtube.com/@TED
 - Great big story: https://www.youtube.com/@GreatBigStory
+- VOA Learning English: https://www.youtube.com/@voalearningenglish
 
 
 # Book

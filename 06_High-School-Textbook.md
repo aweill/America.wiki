@@ -1,1 +1,1 @@
-- Glencoe Science
+- Glencoe Science (McGraw Hill)

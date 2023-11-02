@@ -37,8 +37,6 @@
 - 《New Concept English 1-4》
 - 《American Accent Training》
 - 《4000 essential english words》
-- 《》
-- 《》
 
 
 

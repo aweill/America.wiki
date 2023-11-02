@@ -13,6 +13,7 @@
 - New york times audio: https://www.nytimes.com/by/new-york-times-audio
 - NPR Podcasts & Shows: https://www.npr.org/podcasts-and-shows/
 - VOA: https://learningenglish.voanews.com/
+- 6-Minute English from the BBC: https://www.bbc.co.uk/learningenglish/english/features/6-minute-english
 
 
 # Live Videos
@@ -25,6 +26,7 @@
 - TED talk: https://www.youtube.com/@TED
 - Great big story: https://www.youtube.com/@GreatBigStory
 - VOA Learning English: https://www.youtube.com/@voalearningenglish
+- BBC Learning English: https://www.youtube.com/@bbclearningenglish
 
 
 # Book

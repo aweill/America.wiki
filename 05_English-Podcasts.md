@@ -1,7 +1,7 @@
 # Podcast Platform
 
 - Google Podcast: https://podcasts.google.com/
-
+- Spotify Podcast: https://open.spotify.com/genre/podcasts-web
 
 
 # Podcast & Radio

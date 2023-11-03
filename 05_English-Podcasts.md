@@ -1,3 +1,8 @@
+# Podcast Platform
+
+- Google Podcast: https://podcasts.google.com/
+
+
 
 # Podcast & Radio
 

@@ -32,7 +32,7 @@
 - Great big story: https://www.youtube.com/@GreatBigStory
 - VOA Learning English: https://www.youtube.com/@voalearningenglish
 - BBC Learning English: https://www.youtube.com/@bbclearningenglish
-
+- vox: https://www.youtube.com/@Vox
 
 # Book
 

@@ -1,10 +1,10 @@
-# Podcast Platform
+# 1. Podcast Platform
 
 - Google Podcast: https://podcasts.google.com/
 - Spotify Podcast: https://open.spotify.com/genre/podcasts-web
 
 
-# Podcast & Radio
+# 2. Podcast & Radio
 
 - Englishpod：https://archive.org/details/englishpod_all
 - Scientific American podcast: https://www.scientificamerican.com/podcasts/
@@ -21,7 +21,7 @@
 - 6-Minute English from the BBC: https://www.bbc.co.uk/learningenglish/english/features/6-minute-english
 
 
-# Live Videos
+# 3. Live Videos
 
 ### 1. 网站
 
@@ -40,7 +40,7 @@
 - Vox: https://www.youtube.com/@Vox
 - Ted-ed: https://www.youtube.com/@TEDEd
 
-# Book
+# 4. Book
 
 - 《Word Smart》
 - 《Verbal Advantage》

@@ -1,3 +1,9 @@
+
+
+<p align="center">
+<img src="https://github.com/aweill/America/blob/master/pic/uni.png" alt="U.S. Map" width="600">
+</p>
+
 Here is a list of some of the top universities in the United States, ranked based on various reputable sources and their academic reputation:
 
 1. Harvard University

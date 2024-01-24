@@ -19,6 +19,7 @@
 - NPR Podcasts & Shows: https://www.npr.org/podcasts-and-shows/
 - VOA: https://learningenglish.voanews.com/
 - 6-Minute English from the BBC: https://www.bbc.co.uk/learningenglish/english/features/6-minute-english
+- BBC sounds: https://www.bbc.co.uk/sounds/podcasts/all-podcasts
 
 
 # 3. Live Videos
